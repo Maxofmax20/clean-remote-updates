@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "3.5.8",
-  "apkUrl": "https://raw.githubusercontent.com/Maxofmax20/clean-remote-updates/main/apks/Clean-Remote-3.5.8.apk",
-  "sha256": "60127c9f82dcbbd3eaf9ebf79324967f43b35196bbecaed63539ee5fa3c1bd3e",
-  "sizeBytes": 1996714,
-  "notes": "Material dialogs throughout the app, TV chooser and keypad as animated bottom sheets, slide/fade window transitions, Snackbars instead of toasts, and JavaScript-dialog handling with CSS transitions in the v3 web UI. Existing TV pairing and features preserved."
+  "versionCode": 31,
+  "versionName": "3.5.9",
+  "apkUrl": "https://raw.githubusercontent.com/Maxofmax20/clean-remote-updates/main/apks/Clean-Remote-3.5.9.apk",
+  "sha256": "67a1651135e31d17cc66dbfba4669859eb1d90568d3eea6fab25b34ebafec2b2",
+  "sizeBytes": 5689023,
+  "notes": "Assistant linking moved to the new remote.projects.lovie.me address after the old demos25.me address expired; saved links move over automatically. Updated Material library. Existing TV pairing and features preserved."
 }
